@@ -1,0 +1,14 @@
+# personal or rebuilt: never publish these
+books/
+models/
+shelves/
+catalog.json
+INDEX.md
+index.pkl
+vectors.npz
+usage.jsonl
+_backup*/
+*.bak*
+*.tmp
+__pycache__/
+.env
